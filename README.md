@@ -2,7 +2,7 @@
 
 Home Assistant custom integration for automatic, event-driven cover monitoring by native labels, areas, and floors.
 
-**Version:** 1.0.0 · **State:** Stable · **Declared minimum:** Home Assistant 2026.11.0
+**Version:** 1.0.1 · **State:** Stable · **Declared minimum:** Home Assistant 2026.11.0 · **License:** MIT
 
 ## Português
 
@@ -27,7 +27,7 @@ Principais funcionalidades:
 3. Instale **Tech@Home Covers** e reinicie o Home Assistant.
 4. Aceda a **Definições → Dispositivos e Serviços → Adicionar integração** e selecione **Tech@Home Covers**.
 
-O repositório inclui metadados HACS, mas não pertence ao catálogo oficial HACS. A instalação desta release através do HACS permanece por confirmar no LAB.
+O repositório inclui metadados HACS e é validado estruturalmente pelo workflow HACS, mas não pertence ao catálogo oficial HACS. A instalação desta release como repositório personalizado permanece por confirmar num Home Assistant real no LAB.
 
 ### Instalação manual, atualização e rollback
 
@@ -70,7 +70,11 @@ No Home Card V0.2.4, ative `covers_auto: true`. Selecione âmbitos globais, de p
 
 Confirme a etiqueta diretamente nas entidades, a área efetiva e a associação ao piso. Consulte `unavailable`, `no_area`, `no_floor`, `position_known` e `availability_percentage`, e procure `techathome_covers` nos registos do Home Assistant. Após uma alteração estrutural inesperada, recarregue a integração.
 
-A instalação HACS, os testes completos dentro do Home Assistant, o ciclo completo de todas as classes de estore, reinícios, conflitos de coexistência e instalações de maior dimensão não foram todos verificados de forma independente. Consulte [CHANGELOG.md](CHANGELOG.md) e [LAB_VALIDATION_1.0.0.md](LAB_VALIDATION_1.0.0.md).
+A instalação real através do HACS, os testes completos dentro do Home Assistant, o ciclo completo de todas as classes de estore, reinícios, conflitos de coexistência e instalações de maior dimensão não foram todos verificados de forma independente. Consulte [CHANGELOG.md](CHANGELOG.md), [RELEASE_NOTES.md](RELEASE_NOTES.md) e [LAB_VALIDATION_1.0.0.md](LAB_VALIDATION_1.0.0.md).
+
+### Licença
+
+Tech@Home Covers é distribuído sob a [licença MIT](LICENSE).
 
 ## English
 
@@ -95,7 +99,7 @@ Key features:
 3. Install **Tech@Home Covers** and restart Home Assistant.
 4. Go to **Settings → Devices & services → Add integration** and select **Tech@Home Covers**.
 
-The repository includes HACS metadata but is not part of the default HACS catalog. Installing this release through HACS remains a LAB verification step.
+The repository includes HACS metadata and is structurally validated by the HACS workflow, but it is not part of the default HACS catalog. Installing this release as a custom repository on a real Home Assistant instance remains a LAB verification step.
 
 ### Manual installation, update, and rollback
 
@@ -138,4 +142,8 @@ Enable `covers_auto: true` in Home Card V0.2.4. Select global, floor, or distinc
 
 Verify the label directly on entities, the effective area, and floor assignment. Inspect `unavailable`, `no_area`, `no_floor`, `position_known`, and `availability_percentage`, and search Home Assistant logs for `techathome_covers`. Reload the integration after an unexpected structural change.
 
-HACS installation, full Home Assistant integration tests, complete cycles for every cover class, restart behavior, coexistence edge cases, and larger installations have not all been independently verified. See [CHANGELOG.md](CHANGELOG.md) and [LAB_VALIDATION_1.0.0.md](LAB_VALIDATION_1.0.0.md).
+Real HACS installation, full Home Assistant integration tests, complete cycles for every cover class, restart behavior, coexistence edge cases, and larger installations have not all been independently verified. See [CHANGELOG.md](CHANGELOG.md), [RELEASE_NOTES.md](RELEASE_NOTES.md), and [LAB_VALIDATION_1.0.0.md](LAB_VALIDATION_1.0.0.md).
+
+### License
+
+Tech@Home Covers is distributed under the [MIT License](LICENSE).

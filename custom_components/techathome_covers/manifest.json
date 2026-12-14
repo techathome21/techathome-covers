@@ -8,7 +8,8 @@
   "documentation": "https://github.com/techathome21/techathome-covers",
   "integration_type": "service",
   "iot_class": "local_push",
+  "issue_tracker": "https://github.com/techathome21/techathome-covers/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
