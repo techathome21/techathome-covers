@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tech@Home Covers",
+        "description": "Monitoriza estores com a etiqueta Cover."
+      }
+    },
+    "abort": {
+      "already_configured": "Já configurado"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "total": {
+        "name": "Total"
+      },
+      "open": {
+        "name": "Abertos"
+      },
+      "closed": {
+        "name": "Fechados"
+      },
+      "opening": {
+        "name": "Em abertura"
+      },
+      "closing": {
+        "name": "Em fecho"
+      },
+      "unavailable": {
+        "name": "Indisponíveis"
+      },
+      "position_average": {
+        "name": "Posição média"
+      },
+      "status": {
+        "name": "Estado"
+      },
+      "no_area": {
+        "name": "Sem área"
+      },
+      "no_floor": {
+        "name": "Sem piso"
+      },
+      "availability_percentage": {
+        "name": "Disponibilidade"
+      },
+      "position_known": {
+        "name": "Posições conhecidas"
+      }
+    },
+    "binary_sensor": {
+      "open": {
+        "name": "Estores abertos"
+      }
+    }
+  }
+}
