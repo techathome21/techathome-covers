@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tech@Home Covers",
+        "description": "Monitor covers labelled Cover."
+      }
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "total": {
+        "name": "Total"
+      },
+      "open": {
+        "name": "Open"
+      },
+      "closed": {
+        "name": "Closed"
+      },
+      "opening": {
+        "name": "Opening"
+      },
+      "closing": {
+        "name": "Closing"
+      },
+      "unavailable": {
+        "name": "Unavailable"
+      },
+      "position_average": {
+        "name": "Average position"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "no_area": {
+        "name": "Without area"
+      },
+      "no_floor": {
+        "name": "Without floor"
+      },
+      "availability_percentage": {
+        "name": "Availability"
+      },
+      "position_known": {
+        "name": "Known positions"
+      }
+    },
+    "binary_sensor": {
+      "open": {
+        "name": "Open covers"
+      }
+    }
+  }
+}
